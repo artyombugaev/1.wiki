@@ -1,0 +1,7 @@
+x = int(input ('Введите первое число: '))
+y = int(input ('Введите второе число: '))
+z = int(input ('Введите третье число: '))
+if x > 10 and y > 10 and z > 10:
+    print('Yes')
+else:
+    print('No')
